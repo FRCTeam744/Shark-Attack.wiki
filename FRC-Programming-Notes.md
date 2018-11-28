@@ -1,0 +1,9 @@
+Welcome to the Shark-Attack wiki!
+Here is a link to example C++ code: https://github.com/Techbrick/Steamworks/blob/master/Robot.cpp
+
+FRC documentation is located: https://wpilib.screenstepslive.com/s/currentCS/m/cpp/l/145319-creating-your-benchtop-test-program
+
+and https://wpilib.screenstepslive.com/s/4485
+
+Talon SRX Manual: file:///C:/Users/ScottG/Downloads/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual%20(3).pdf
+

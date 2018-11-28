@@ -9,3 +9,6 @@ Talon SRX Manual: file:///C:/Users/ScottG/Downloads/Talon%20SRX%20Victor%20SPX%2
 
 CTRE Phoenix documentation link:
 https://github.com/CrossTheRoadElec/Phoenix-Documentation#test-the-phoenix-install-in-eclipse
+
+Chief Delphi Example Code link:
+https://www.chiefdelphi.com/forums/showthread.php?t=141899

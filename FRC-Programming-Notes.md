@@ -5,6 +5,8 @@ FRC documentation is located: https://wpilib.screenstepslive.com/s/currentCS/m/c
 
 and https://wpilib.screenstepslive.com/s/4485
 
+Eclipse Oxygen Link: https://www.eclipse.org/downloads/packages/release/oxygen
+
 Talon SRX Manual: file:///C:/Users/ScottG/Downloads/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual%20(3).pdf
 
 CTRE Phoenix documentation link:

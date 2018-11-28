@@ -7,3 +7,5 @@ and https://wpilib.screenstepslive.com/s/4485
 
 Talon SRX Manual: file:///C:/Users/ScottG/Downloads/Talon%20SRX%20Victor%20SPX%20-%20Software%20Reference%20Manual%20(3).pdf
 
+CTRE Phoenix documentation link:
+https://github.com/CrossTheRoadElec/Phoenix-Documentation#test-the-phoenix-install-in-eclipse
